@@ -1,5 +1,7 @@
 # Monetry Terminal (add-on)
 
+**Website:** [monetry.in](https://monetry.in/) · **Telegram:** [@monetryalertmonth](https://t.me/monetryalertmonth)
+
 `web/terminal.html` — Monetry backend ke upar ek original dark terminal UI.
 Copy-style light dashboard ke bajaye Monetry brand (navy `#060b18`, cyan accents,
 Space Grotesk + JetBrains Mono) ke saath alag layout: order-flow board center me,

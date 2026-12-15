@@ -4,7 +4,21 @@ NSE market dashboard that runs on **your own computer**, fetches **public** data
 
 > **Educational software, not investment advice.** Patterns, backtests and notes are produced by fixed rules from public/broker data and may be wrong or delayed. Backtests are not promises. You are responsible for every trade you take.
 
+<p align="center">
+  <a href="https://monetry.in/"><img src="https://img.shields.io/badge/Website-monetry.in-0ea5e9?style=for-the-badge&logo=globe&logoColor=white" alt="Website: monotery.in"></a>
+  <a href="https://t.me/monetryalertmonth"><img src="https://img.shields.io/badge/Telegram-%40monetryalertmonth-229ED9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram: @monetryalertmonth"></a>
+  <a href="#quick-start-no-coding-needed"><img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.10+"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=for-the-badge" alt="License: MIT"></a>
+</p>
+
 ![Monetry Terminal — live](docs/screenshots/terminal-live.png)
+
+## 🌐 Website & Community
+
+|  |  |
+|---|---|---|
+| 🌐 **Website** | [monetry.in](https://monetry.in/) — official Monetry website |
+| ✈️ **Telegram** | [@monetryalertmonth](https://t.me/monetryalertmonth) — market updates, terminal updates & community discussion |
 
 ## What's inside
 - **Order Flow Board** — bulls vs bears breadth, through-the-day flow, strongest/weakest stocks
@@ -74,3 +88,5 @@ Your keys are checked with a real Angel One login before anything is saved, then
 
 ## License
 MIT for this codebase — see [`LICENSE`](LICENSE). Educational software, not investment advice.
+
+**Website:** [monetry.in](https://monetry.in/) · **Telegram:** [@monetryalertmonth](https://t.me/monetryalertmonth)
